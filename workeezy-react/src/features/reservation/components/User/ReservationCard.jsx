@@ -44,7 +44,6 @@ export default function ReservationCard({ data, isSelected, onSelect }) {
         timer: 3000,
         timerProgressBar: true,
     });
-
     return (
         <>
             <div
